@@ -65,7 +65,7 @@ public class Project extends AbstractEntity {
 
 ## Importieren aller Module mitsamt dazugehörigen Studiengängen
 Um Module schlussendlich in Project-Service referenzieren zu können, werden Module vom Module-Service mittels einer synchronen REST-Abfrage importiert.
-Genutzt wird dabei die Library Traverson. Die begründete Entscheidnung für die Libray Traverson kann [hier](LINK zu “Service-Übergreifende REST-Abfragen”) nachgelesen werden.
+Genutzt wird dabei die Library Traverson. Die begründete Entscheidnung für die Library Traverson kann [hier](LINK zu “Service-Übergreifende REST-Abfragen”) nachgelesen werden.
 Der Importiervorgang kann dabei in zwei Phasen unterteilt werden. <br/> <br/>
 
 In einer ersten Phase werden Module mittels der Klasse *ModuleClient* angefragt. Dabei wird zuerst eine *PagedResource* unter Berücksichtigung der Suchkriterien angefragt. Jede Seite der *PagedResource* wird einzeln angefragt und abgearbeitet. Es wird jeweils eine begrenzte Anzahl an Modulen pro Seite verarbeitet. Für jedes Modul werden anschließend die dazugehörigen Studiengänge bezogen.
