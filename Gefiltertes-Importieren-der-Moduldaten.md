@@ -65,7 +65,7 @@ public class Project extends AbstractEntity {
 
 ## Importieren aller Module mitsamt dazugehörigen Studiengängen
 Um Module schlussendlich in Project-Service referenzieren zu können, werden Module vom Module-Service mittels einer synchronen REST-Abfrage importiert.
-Genutzt wird dabei die Library Traverson. Die begründete Entscheidnung für die Library Traverson kann [hier](LINK zu “Service-Übergreifende REST-Abfragen”) nachgelesen werden.
+Genutzt wird dabei die Library Traverson. Die begründete Entscheidnung für die Library Traverson kann [hier](https://github.com/Archi-Lab/prox-documentation/wiki/Service-%C3%9Cbergreifende-REST-Abfragen) nachgelesen werden.
 Der Importiervorgang kann dabei in zwei Phasen unterteilt werden. <br/> <br/>
 
 In einer ersten Phase werden Module mittels der Klasse *ModuleClient* angefragt. Dabei wird zuerst eine *PagedResource* unter Berücksichtigung der Suchkriterien angefragt. Jede Seite der *PagedResource* wird einzeln angefragt und abgearbeitet. Es wird jeweils eine begrenzte Anzahl an Modulen pro Seite verarbeitet. Für jedes Modul werden anschließend die dazugehörigen Studiengänge bezogen.
@@ -75,7 +75,7 @@ In einer zweiten Phase werden Module mittels der Klasse *ModuleService* persisti
 (ISSUE)[prox-project-service #5]
 
 ## Umstellen der Beziehung zwischen Modulen und Studiengängen
-Aufgrund der schlechten Datenkonsistenz und Haltung der aus HOPS bezogenen Daten (LINK zu HOPS import) können Module nicht sauber Studiengängen zugeordenet werden. 
+Aufgrund der schlechten Datenkonsistenz und Haltung der aus [HOPS bezogenen Daten](https://github.com/Archi-Lab/prox-module-service/wiki/hops_beispiel) können Module nicht sauber Studiengängen zugeordenet werden. 
 Beispielsweise ist ein Modul *Bachelorarbeit* für drei Studiengänge definiert und zugleich existiert ein Modul *Bachelorarbeit*, welches nur für einen Studiengang definiert ist.
 Um die Daten sauber nutzen zu können, wurde die Beziehung von Modulen zu Studiengängen zu einer 1-n Beziehung umgeändert. Dabei werden Module unidirektional von Studiengängen referenziert.
 
