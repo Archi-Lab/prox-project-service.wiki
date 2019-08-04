@@ -61,8 +61,6 @@ public class Project extends AbstractEntity {
 }
 ```
 
-(ISSUE)[prox-project-service #7]
-
 ## Importieren aller Module mitsamt dazugehörigen Studiengängen
 Um Module schlussendlich in Project-Service referenzieren zu können, werden Module vom Module-Service mittels einer synchronen REST-Abfrage importiert.
 Genutzt wird dabei die Library Traverson. Die begründete Entscheidnung für die Library Traverson kann [hier](https://github.com/Archi-Lab/prox-documentation/wiki/Service-%C3%9Cbergreifende-REST-Abfragen) nachgelesen werden.
@@ -71,8 +69,6 @@ Der Importiervorgang kann dabei in zwei Phasen unterteilt werden. <br/> <br/>
 In einer ersten Phase werden Module mittels der Klasse *ModuleClient* angefragt. Dabei wird zuerst eine *PagedResource* unter Berücksichtigung der Suchkriterien angefragt. Jede Seite der *PagedResource* wird einzeln angefragt und abgearbeitet. Es wird jeweils eine begrenzte Anzahl an Modulen pro Seite verarbeitet. Für jedes Modul werden anschließend die dazugehörigen Studiengänge bezogen.
 <br/> <br/>
 In einer zweiten Phase werden Module mittels der Klasse *ModuleService* persistiert. Wenn ein Modul vorhanden ist, wird es aktualisiert, ansonsten wird es neu hinzugefügt.
-
-(ISSUE)[prox-project-service #5]
 
 ## Umstellen der Beziehung zwischen Modulen und Studiengängen
 Aufgrund der schlechten Datenkonsistenz und Haltung der aus [HOPS bezogenen Daten](https://github.com/Archi-Lab/prox-module-service/wiki/hops_beispiel) können Module nicht sauber Studiengängen zugeordenet werden. 
@@ -100,8 +96,6 @@ public class Module extends AbstractEntity {
 ## Umstellen des Imports auf verändertes Datenmodell
 Da Module nun keine Referenz mehr auf die dazugehörigen Studiengänge aufweisen, müssen Module und Studiengänge nun über die *StudyCourses*-Ressource anstatt über die *Module*-Ressource importiert werden. 
 Angefragt werden die Studiengänge nun mithilfe der Klasse *StudyCourseClient* und mithilfe der Klasse *StudyCourseService* persistiert.
-
-(ISSUE)[prox-project-service #16]
 
 
 
