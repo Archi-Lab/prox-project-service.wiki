@@ -40,13 +40,13 @@ Diese Ressource ist eine Kopie der Ressource "Module" aus dem Service "module-se
 | self   | Self Link der Ressource             |
 | module | Link, der auf diese Ressoruce zeigt |
 
-Link zu profile: "https://gpdev.archi-lab.io/profile/projectModules"
-Link zu search: "https://gpdev.archi-lab.io/projectModules/search"
+Link zu profile: "https://api.prox.archi-lab.io/profile/projectModules"
+Link zu search: "https://api.prox.archi-lab.io/projectModules/search"
 
 **Search Links:**
 
 findByExternalModuleID: 
-`https://gpdev.archi-lab.io/projectModules/search/findByExternalModuleID{?externalModuleID}`
+`https://api.prox.archi-lab.io/projectModules/search/findByExternalModuleID{?externalModuleID}`
 
 ### Ressource: StudyCourse 
 
@@ -95,16 +95,16 @@ Diese Ressource ist eine Kopie der Ressource "StudyCourse" aus dem Service "modu
 | studyCourse | Link, der auf diese Ressource zeigt |
 | modules     | Liste Module dieses Studienganges   |
 
-Link zu profile: "https://gpdev.archi-lab.io/profile/projectStudyCourses"
-Link zu search: "https://gpdev.archi-lab.io/projectStudyCourses/search"
+Link zu profile: "https://api.prox.archi-lab.io/profile/projectStudyCourses"
+Link zu search: "https://api.prox.archi-lab.io/projectStudyCourses/search"
 
 **Search Links:**
 
 findByExternalStudyCourseID: 
-`https://gpdev.archi-lab.io/projectStudyCourses/search/findByExternalStudyCourseID{?externalStudyCourseID}`
+`https://api.prox.archi-lab.io/projectStudyCourses/search/findByExternalStudyCourseID{?externalStudyCourseID}`
 
 findByAcademicDegree:
-`https://gpdev.archi-lab.io/projectStudyCourses/search/findByAcademicDegree{?academicDegree}`
+`https://api.prox.archi-lab.io/projectStudyCourses/search/findByAcademicDegree{?academicDegree}`
 
 ### Ressource: Project
 
@@ -160,14 +160,14 @@ Der Supervisor ist derjenige, der für das Projekt verantwortlich ist.
 
 Es besteht eine many to many Beziehung von Modulen und  Projekten. Der Grund liegt darin, dass z.b. bei dem Modul Bachelor, auch das Modul Kolloquium zur Bachelorarbeit existiert, und diese zusammen gehören, aber als getrennte Module existieren.
 
-Link zu profile: "https://gpdev.archi-lab.io/profile/projects"
-Link zu search: "https://gpdev.archi-lab.io/projects/search"
+Link zu profile: "https://api.prox.archi-lab.io/profile/projects"
+Link zu search: "https://api.prox.archi-lab.io/projects/search"
 
 **Search Links:**
 
 findByStatus:
-`https://gpdev.archi-lab.io/projects/search/findByStatus{?status}`
+`https://api.prox.archi-lab.io/projects/search/findByStatus{?status}`
 
 findBySupervisorName_SupervisorNameContaining:
-`https://gpdev.archi-lab.io/projects/search/findBySupervisorName_SupervisorNameContaining{?supervisorName}`
+`https://api.prox.archi-lab.io/projects/search/findBySupervisorName_SupervisorNameContaining{?supervisorName}`
 
