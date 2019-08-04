@@ -4,6 +4,8 @@ Dieser Service stellt Daten der Typen: Project, Module, StudyCourse bereit. Dies
 
 
 
+
+
 ### Ressource: Module
 
 ```json

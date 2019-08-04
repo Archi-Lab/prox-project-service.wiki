@@ -1,4 +1,4 @@
-# Bearbeitete Issues und Aufgaben im Verlauf von GP-SS_2019
+# Bearbeitete Issues und Änderungen im Verlauf von GP-SS_2019
 
 ### Issue #1  
 
@@ -40,6 +40,7 @@ Siehe: [Berechtigungen](https://github.com/Archi-Lab/prox-project-service/wiki/B
 
 *Beschreibung:*
 
+Diese Einsteigeraufgabe hat sich damit beschäftigt, die Status anzupassen, welche ein Projekt durchlaufen kann. Dies war eine einfache Umbenennungsaufgabe.
 Projekte sollen eine Status haben, welcher die Werte "verfügbar", "laufend" und "abgeschlossen"  annehmen kann.
 
 ### Issue #5  
@@ -59,9 +60,8 @@ Die Relevanten Module sollen aus dem modul-service importiert und abgespeichert 
 [US-2: Zeitstempel-Attribute "erstellt", "geändert am" sowie "Ersteller" im Backend](https://github.com/Archi-Lab/prox-project-service/issues/6)
 
 *Beschreibung:*
-
-Proejtek sollen die Attirbute "erstellt" und "geädnert am" erhalten. Diese sind zeitstemepl und sollen automatisch gesetzt werden.
-Das Attribut "ersteller" soll beim Erstellen eines Projektes gesetzt werden und soll den Namen des Erstellers beinhalten.
+Projekte sollen die Attirbute "erstellt" und "geändert am" erhalten. Diese sind Zeitstemepel und sollen automatisch gesetzt werden.
+Das Attribut "ersteller" soll beim Erstellen eines Projektes gesetzt werden und soll den Namen des Erstellers beinhalten und danach nicht mehr geändert werden. Es kann nur einen Ersteller geben.
 
 ### Issue #7  
 
@@ -161,6 +161,6 @@ Es solle eine Strategie entwickelt werden, mit der manuell Backups von der Daten
 
 *Beschreibung:*
 
-Die Hops API wurde geändert. es ist, nötig, den Import daran anzupassen. Dazu gehört auch eine Analyse der HOPS Datensätze.
+Die Hops API wurde geändert. Es ist, nötig, den Import daran anzupassen und zu prüfen, ob die Struktur sich im modul-service geändert hat und ob alle Datensätze korrekt vorliegen mit korrektem Inhalt.
 
 Siehe: [Gefiltertes-Importieren-der-Moduldaten](Gefiltertes-Importieren-der-Moduldaten)
