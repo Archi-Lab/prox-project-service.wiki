@@ -13,7 +13,7 @@
 - Filteroptionen nahc Ersteller bereitstellen (Issue #8)
 - Verknüpfung Modul - Studiengang hergestelllt (Issue #13)
 
-[Alle Issues und Änderungen](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019.md)
+[Alle Issues und Änderungen](https://github.com/Archi-Lab/prox-project-service/wiki/Issues_Version_GP-SS_2019)
 
 ## Version 1.0 Initiale Version
 

@@ -163,4 +163,4 @@ Es solle eine Strategie entwickelt werden, mit der manuell Backups von der Daten
 
 Die Hops API wurde geändert. es ist, nötig, den Import daran anzupassen. Dazu gehört auch eine Analyse der HOPS Datensätze.
 
-Siehe: [Gefiltertes-Importieren-der-Moduldaten](Gefiltertes-Importieren-der-Moduldaten.md)
+Siehe: [Gefiltertes-Importieren-der-Moduldaten](Gefiltertes-Importieren-der-Moduldaten)
