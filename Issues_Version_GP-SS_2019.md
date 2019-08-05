@@ -112,6 +112,7 @@ Projekte sollen das Attribut "Betreuer" beistzen, welches besagt, wer für das P
 *Beschreibung:*
 
 Das Attribut "Betreuer" soll zu "supervisor" umbenannt werden.
+Dies sollte auch dazu dienen, um zu zeigen, dass Änderungen an der Datenbank möglich sind.
 
 ### Issue #12  
 
