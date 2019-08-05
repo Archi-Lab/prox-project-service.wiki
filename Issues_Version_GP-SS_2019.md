@@ -53,6 +53,8 @@ Projekte sollen eine Status haben, welcher die Werte "verfügbar", "laufend" und
 
 Die Relevanten Module sollen aus dem modul-service importiert und abgespeichert werden. Von Interesse sind alle Module, die direkt in Bezug zu PP, BA und Ma Modulen stehen.
 
+Siehe: [Import der Moduldaten](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+
 ### Issue #6  
 
 *Titel:*
@@ -73,6 +75,8 @@ Das Attribut "ersteller" soll beim Erstellen eines Projektes gesetzt werden und 
 
 Projekte sollen mit den Modulen verknüpft werden. Dabie kann ein Projekt mit 1 bis n Modulen verknüpft sein.
 
+Siehe: [Verknüpfen von Projekten mit Modulen](https://github.com/Archi-Lab/prox-project-service/wiki/Gefiltertes-Importieren-der-Moduldaten)
+
 ### Issue #8  
 
 *Titel:*
@@ -83,6 +87,8 @@ Projekte sollen mit den Modulen verknüpft werden. Dabie kann ein Projekt mit 1 
 
 Das Repository von Projekten soll eine Filterfunktion bereitstellen, welche es erlaubt, Projekte nach dem Ersteller zu filtern.
 
+Siehe:  [Filterfunktionen](https://github.com/Archi-Lab/prox-project-service/wiki/Ressourcen#Project) 
+
 ### Issue #9  
 
 *Titel:*
@@ -92,6 +98,8 @@ Das Repository von Projekten soll eine Filterfunktion bereitstellen, welche es e
 *Beschreibung:*
 
 Es soll eine Strategie ausgearbeitet werden, mit der die Datenbank geändert werden kann, wenn der Service geändert wird.
+
+Siehe [Migrationsstrategie](https://github.com/Archi-Lab/prox-documentation/wiki/Datenbank-Migration) 
 
 ### Issue #10  
 
@@ -153,6 +161,8 @@ Alle Studiengangsdaten sollen vom modul-service imporitert und gespeicehrt werde
 *Beschreibung:*
 
 Es solle eine Strategie entwickelt werden, mit der manuell Backups von der Datenbank erstellt werden können. Diese Backups sollen vom Server herunterladbar sein und es soll möglich sein, die Backups wieder einzuspielen.
+
+Siehe: [Manuelles Datenbank Backup](https://github.com/Archi-Lab/prox-documentation/wiki/Manuelles-Datenbank-Backup)   
 
 ### Issue #16  
 
