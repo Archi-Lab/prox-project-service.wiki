@@ -2,9 +2,9 @@
 
 Die Authentifizierung findet über einen keycloack Server statt, und es wird ein Bearer Token für Anfragen von Rollen erwartet.
 
-Ressource: **Module** 
-Path: /projectModules/
-**Erlaubte Berechtigungen**
+Ressource: **Module**   
+Pfad: /projectModules/  
+**Erlaubte Berechtigungen **  
 
 | Rolle   | Aktion |
 | ------- | ------ |
@@ -12,9 +12,9 @@ Path: /projectModules/
 | Student | Get    |
 | Dozent  | Get    |
 
-Ressource: **StudyCourse**
-Path: /projectStudyCourses/
-**Erlaubte Berechtigungen**
+Ressource: **StudyCourse**  
+Pfad: /projectStudyCourses/  
+**Erlaubte Berechtigungen ** 
 
 | Rolle   | Aktion |
 | ------- | ------ |
@@ -22,9 +22,9 @@ Path: /projectStudyCourses/
 | Student | Get    |
 | Dozent  | Get    |
 
-Ressource: **Project**
-Path: /projects/
-**Erlaubte Berechtigungen**
+Ressource: **Project**  
+Pfad: /projects/  
+**Erlaubte Berechtigungen ** 
 
 | Rolle   | Aktion                        |
 | ------- | ----------------------------- |
