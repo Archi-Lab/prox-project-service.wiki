@@ -4,8 +4,6 @@ Dieser Service stellt Daten der Typen: Project, Module, StudyCourse bereit. Dies
 
 
 
-
-
 ### Ressource: Module
 
 Pfad: /projectModules/  
@@ -85,12 +83,6 @@ Pfad: /projectStudyCourses/
         },
         "modules" : {
           "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/modules"
-        },
-        "studyDirections" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/studyDirections"
-        },
-        "parentStudyCourse" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/parentStudyCourse"
         }
       }
     }
@@ -176,12 +168,6 @@ Pfad: /projects/
         "tags": {
           "href": "http://localhost:9002/projects/318fc8b4-2c91-498a-aa17-a00316baf982/tags"
     }
-        "studyDirections" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/studyDirections"
-        },
-        "parentStudyCourse" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/parentStudyCourse"
-        }
       }
     }
 ```
@@ -243,72 +229,4 @@ Link zu search: "https://api.prox.archi-lab.io/projects/search"
 | Es wird nach allen Projekten gesucht, die den entsprechenden Supervisor Substring haben. |
 
 
-
-### Ressource: Tag
-
-Pfad: /tags/  
-
-```json
-{
-
-  "id" : "d84056d6-c34a-47f8-a804-a7d4ed648c13",
-  "tagName" : "java",
-
-  "_links" : {
-
-    "self" : {
-
-      "href" : "http://localhost:9002/projectTags/d84056d7-c34a-47f8-a804-a7d4ed648c13"
-
-    },
-
-    "tag" : {
-
-      "href" : "http://localhost:9002/projectTags/d84056d7-c34a-47f8-a804-a7d4ed648c13"
-
-    }
-
-  }
-
-}
-```
-
-### Beschreibung
-
-Ein Tag ist ein Label für ein Projekt. Sie haben jeweils einen einzigartigen Namen. Einen Projekt können meherere Tags zugeordnet sein.
-
-| Feld    | Type | Beschreibung         | Constraints  |
-| ------- | ---- | -------------------- | ------------ |
-| id      | UUID | Die ID des Elementes | Primary Key  |
-| tagName | Text | Der Name des Tags    | max size: 40 |
-
-**Erklärung zu den Feldern:**
-
-| Feld    | Erklärung                                            |
-| ------- | ---------------------------------------------------- |
-| tagName | wird immer automatisch zu Kleinbuchstaben formatiert |
-
-**Links:**
-
-| Links | Beschreibung                        |
-| ----- | ----------------------------------- |
-| self  | Self Link der Ressource             |
-| tag   | Link, der auf diese Ressource zeigt |
-
-Es besteht eine many to many Beziehung von Projekten und  Tags. Der Grund liegt darin, dass ein Projekt viele Tags haben kann und ein Tag zu vielen Projekten verbunden sein kann.
-
-Link zu profile: "https://api.prox.archi-lab.io/profile/tags"  
-Link zu search: "https://api.prox.archi-lab.io/tags/search"    
-
-**Search Links:**
-
-| findByTagName_TagName                                        |
-| ------------------------------------------------------------ |
-| `https://api.prox.archi-lab.io/tags/search/findByTagName_TagName{?tagName}` |
-| Es wird nach dem Tag gesucht, der den entsprechenden Namen hat. |
-
-| findByTagName_TagNameContaining                              |
-| ------------------------------------------------------------ |
-| `https://api.prox.archi-lab.io/tags/search/findByTagName_TagNameContaining{?tagName}` |
-| Es wird nach allen Tags gesucht, die den mitgelieferten Substring im Namen haben. |
 
