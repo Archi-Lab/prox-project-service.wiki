@@ -76,13 +76,13 @@ Pfad: /projectStudyCourses/
       "academicDegree" : Abschlussart (Bachelor / Master),
       "_links" : {
         "self" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID"
         },
         "studyCourse" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID"
         },
         "modules" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/modules"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID/modules"
         }
       }
     }
@@ -157,16 +157,16 @@ Pfad: /projects/
     
       "_links" : {
         "self" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID"
         },
         "studyCourse" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID"
         },
         "modules" : {
-          "href" : "https://gpdev.archi-lab.io/studyCourses/UUID/modules"
+          "href" : "https://api.prox.archi-lab.io/studyCourses/UUID/modules"
         },
         "tags": {
-          "href": "http://localhost:9002/projects/318fc8b4-2c91-498a-aa17-a00316baf982/tags"
+          "href": "http://tag-service/projects/318fc8b4-2c91-498a-aa17-a00316baf982/tags"
     }
       }
     }
